@@ -12,14 +12,14 @@ I'm a third-year Information Science student at **BIT Bangalore**. I build full-
 
 ### `01` Selected work
 
-| | Project | What it does | Built with |
-|:-:|---|---|---|
-| ◆ | **[SlopScore](https://github.com/AlgoWanderer/slopscore)** · [live ↗](https://slopscore.onrender.com) | Paste a public GitHub repo and get a 1–100 score for how risky its code is. Reviews the tarball in memory and never runs it. Benchmarked on 8 vulnerable apps and 27 clean repos. | Node · Express · MongoDB |
-| ◆ | **[Crewbot](https://github.com/AlgoWanderer/crewbot)** · [live ↗](https://crewbot-self.vercel.app) | A chat room where each teammate's Claude Code session joins as a bot and sleeps for free until someone @mentions it. | TypeScript · WebSockets · CLI |
-| ◇ | **[BIT HUB](https://github.com/team-bithub/bit-hub)** · [live ↗](https://bit-hub-virid.vercel.app) | A verified discussion and events platform for BIT students, alumni and staff, with ID checks and self-moderation. | MERN · Vercel Functions |
-| ◇ | **[AniHanko](https://github.com/AlgoWanderer/anihanko)** · [live ↗](https://anihanko.vercel.app) | A fast anime database on the AniList GraphQL API, with a watch-order walker and a personal "stamp book". | React · GraphQL · TanStack Query |
-| ◇ | **[IBM 5100](https://github.com/AlgoWanderer/IBM5100)** · [live ↗](https://algowanderer.github.io/IBM5100/) | A 1975 portable computer in 3D, with a typing keyboard and a working BASIC terminal. | three.js · R3F |
-| ◇ | **[Uni Picker](https://github.com/AlgoWanderer/uni-picker)** · [live ↗](https://algowanderer.github.io/uni-picker/) | Compares universities in Japan, Ireland, Sweden and Germany for a master's, with sourced fees and a cost model. | React · TypeScript |
+| Project | What it does | Built with |
+|---|---|---|
+| **[SlopScore](https://github.com/AlgoWanderer/slopscore)** · [live ↗](https://slopscore.onrender.com) | Paste a public GitHub repo and get a 1–100 score for how risky its code is. Reviews the tarball in memory and never runs it. Benchmarked on 8 vulnerable apps and 27 clean repos. | Node · Express · MongoDB |
+| **[Crewbot](https://github.com/AlgoWanderer/crewbot)** · [live ↗](https://crewbot-self.vercel.app) | A chat room where each teammate's Claude Code session joins as a bot and sleeps for free until someone @mentions it. | TypeScript · WebSockets · CLI |
+| **[BIT HUB](https://github.com/team-bithub/bit-hub)** · [live ↗](https://bit-hub-virid.vercel.app) | A verified discussion and events platform for BIT students, alumni and staff, with ID checks and self-moderation. | MERN · Vercel Functions |
+| **[AniHanko](https://github.com/AlgoWanderer/anihanko)** · [live ↗](https://anihanko.vercel.app) | A fast anime database on the AniList GraphQL API, with a watch-order walker and a personal "stamp book". | React · GraphQL · TanStack Query |
+| **[IBM 5100](https://github.com/AlgoWanderer/IBM5100)** · [live ↗](https://algowanderer.github.io/IBM5100/) | A 1975 portable computer in 3D, with a typing keyboard and a working BASIC terminal. | three.js · R3F |
+| **[Uni Picker](https://github.com/AlgoWanderer/uni-picker)** · [live ↗](https://algowanderer.github.io/uni-picker/) | Compares universities in Japan, Ireland, Sweden and Germany for a master's, with sourced fees and a cost model. | React · TypeScript |
 
 <br>
 
@@ -27,30 +27,30 @@ I'm a third-year Information Science student at **BIT Bangalore**. I build full-
 
 | Project | Pull request | Status |
 |---|---|---|
-| [Mongoose](https://github.com/Automattic/mongoose) | [#16764](https://github.com/Automattic/mongoose/pull/16764) · null-prototype objects handled across maps, sort, queries and `expires` | ![merged](https://img.shields.io/badge/merged-4066FF?style=flat-square) |
-| [mongodb-memory-server](https://github.com/typegoose/mongodb-memory-server) | [#1063](https://github.com/typegoose/mongodb-memory-server/pull/1063), [#1064](https://github.com/typegoose/mongodb-memory-server/pull/1064) · dead links and typos, shipped in v12.0.0 | ![merged](https://img.shields.io/badge/merged-4066FF?style=flat-square) |
-| [Amadeus](https://github.com/Code-Amadeus/Amadeus) | [#318](https://github.com/Code-Amadeus/Amadeus/pull/318) · keeps 31 background asyncio tasks from being lost | ![merged](https://img.shields.io/badge/merged-4066FF?style=flat-square) |
+| [Mongoose](https://github.com/Automattic/mongoose) | [#16764](https://github.com/Automattic/mongoose/pull/16764) · null-prototype objects handled across maps, sort, queries and `expires` | ![merged](https://img.shields.io/badge/merged-1A2AA6?style=flat-square) |
+| [mongodb-memory-server](https://github.com/typegoose/mongodb-memory-server) | [#1063](https://github.com/typegoose/mongodb-memory-server/pull/1063), [#1064](https://github.com/typegoose/mongodb-memory-server/pull/1064) · dead links and typos, shipped in v12.0.0 | ![merged](https://img.shields.io/badge/merged-1A2AA6?style=flat-square) |
+| [Amadeus](https://github.com/Code-Amadeus/Amadeus) | [#318](https://github.com/Code-Amadeus/Amadeus/pull/318) · keeps 31 background asyncio tasks from being lost | ![merged](https://img.shields.io/badge/merged-1A2AA6?style=flat-square) |
 | [npm/cli](https://github.com/npm/cli) | [#10343](https://github.com/npm/cli/pull/10343) · scoped-registry auth for `npm diff` | ![in review](https://img.shields.io/badge/in%20review-3A3F4B?style=flat-square) |
 
 <br>
 
 ### `03` Toolbox
 
-![React](https://img.shields.io/badge/React-1A1D25?style=flat-square&logo=react&logoColor=E9ECF1)
-![TypeScript](https://img.shields.io/badge/TypeScript-1A1D25?style=flat-square&logo=typescript&logoColor=E9ECF1)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-1A1D25?style=flat-square&logo=tailwindcss&logoColor=E9ECF1)
-![Vite](https://img.shields.io/badge/Vite-1A1D25?style=flat-square&logo=vite&logoColor=E9ECF1)
-![three.js](https://img.shields.io/badge/three.js-1A1D25?style=flat-square&logo=threedotjs&logoColor=E9ECF1)
-![Node.js](https://img.shields.io/badge/Node.js-1A1D25?style=flat-square&logo=nodedotjs&logoColor=E9ECF1)
-![Express](https://img.shields.io/badge/Express-1A1D25?style=flat-square&logo=express&logoColor=E9ECF1)
-![MongoDB](https://img.shields.io/badge/MongoDB-1A1D25?style=flat-square&logo=mongodb&logoColor=E9ECF1)
-![GraphQL](https://img.shields.io/badge/GraphQL-1A1D25?style=flat-square&logo=graphql&logoColor=E9ECF1)
-![Java](https://img.shields.io/badge/Java-1A1D25?style=flat-square&logo=openjdk&logoColor=E9ECF1)
-![Python](https://img.shields.io/badge/Python-1A1D25?style=flat-square&logo=python&logoColor=E9ECF1)
-![Vitest](https://img.shields.io/badge/Vitest-1A1D25?style=flat-square&logo=vitest&logoColor=E9ECF1)
-![Playwright](https://img.shields.io/badge/Playwright-1A1D25?style=flat-square&logo=playwright&logoColor=E9ECF1)
-![Vercel](https://img.shields.io/badge/Vercel-1A1D25?style=flat-square&logo=vercel&logoColor=E9ECF1)
-![Render](https://img.shields.io/badge/Render-1A1D25?style=flat-square&logo=render&logoColor=E9ECF1)
+![React](https://img.shields.io/badge/React-1A2AA6?style=flat-square&logo=react&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-1A2AA6?style=flat-square&logo=typescript&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-1A2AA6?style=flat-square&logo=tailwindcss&logoColor=FFFFFF)
+![Vite](https://img.shields.io/badge/Vite-1A2AA6?style=flat-square&logo=vite&logoColor=FFFFFF)
+![three.js](https://img.shields.io/badge/three.js-1A2AA6?style=flat-square&logo=threedotjs&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-1A2AA6?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
+![Express](https://img.shields.io/badge/Express-1A2AA6?style=flat-square&logo=express&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-1A2AA6?style=flat-square&logo=mongodb&logoColor=FFFFFF)
+![GraphQL](https://img.shields.io/badge/GraphQL-1A2AA6?style=flat-square&logo=graphql&logoColor=FFFFFF)
+![Java](https://img.shields.io/badge/Java-1A2AA6?style=flat-square&logo=openjdk&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-1A2AA6?style=flat-square&logo=python&logoColor=FFFFFF)
+![Vitest](https://img.shields.io/badge/Vitest-1A2AA6?style=flat-square&logo=vitest&logoColor=FFFFFF)
+![Playwright](https://img.shields.io/badge/Playwright-1A2AA6?style=flat-square&logo=playwright&logoColor=FFFFFF)
+![Vercel](https://img.shields.io/badge/Vercel-1A2AA6?style=flat-square&logo=vercel&logoColor=FFFFFF)
+![Render](https://img.shields.io/badge/Render-1A2AA6?style=flat-square&logo=render&logoColor=FFFFFF)
 
 <br>
 
@@ -58,4 +58,3 @@ I'm a third-year Information Science student at **BIT Bangalore**. I build full-
 
 [**algowanderer.me**](https://algowanderer.me) &nbsp;·&nbsp; [Writing](https://algowanderer.me/blog) &nbsp;·&nbsp; [Résumé](https://algowanderer.me/files/Arnav_M_Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/arnav-m-26786a32b)
 
-<sub>◆ flagship &nbsp; ◇ project</sub>
