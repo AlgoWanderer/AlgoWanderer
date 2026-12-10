@@ -27,30 +27,30 @@ I'm a third-year Information Science student at **BIT Bangalore**. I build full-
 
 | Project | Pull request | Status |
 |---|---|---|
-| [Mongoose](https://github.com/Automattic/mongoose) | [#16764](https://github.com/Automattic/mongoose/pull/16764) · null-prototype objects handled across maps, sort, queries and `expires` | ![merged](https://img.shields.io/badge/merged-FF4D1A?style=flat-square) |
-| [mongodb-memory-server](https://github.com/typegoose/mongodb-memory-server) | [#1063](https://github.com/typegoose/mongodb-memory-server/pull/1063), [#1064](https://github.com/typegoose/mongodb-memory-server/pull/1064) · dead links and typos, shipped in v12.0.0 | ![merged](https://img.shields.io/badge/merged-FF4D1A?style=flat-square) |
-| [Amadeus](https://github.com/Code-Amadeus/Amadeus) | [#318](https://github.com/Code-Amadeus/Amadeus/pull/318) · keeps 31 background asyncio tasks from being lost | ![merged](https://img.shields.io/badge/merged-FF4D1A?style=flat-square) |
-| [npm/cli](https://github.com/npm/cli) | [#10343](https://github.com/npm/cli/pull/10343) · scoped-registry auth for `npm diff` | ![in review](https://img.shields.io/badge/in%20review-3A3A35?style=flat-square) |
+| [Mongoose](https://github.com/Automattic/mongoose) | [#16764](https://github.com/Automattic/mongoose/pull/16764) · null-prototype objects handled across maps, sort, queries and `expires` | ![merged](https://img.shields.io/badge/merged-4066FF?style=flat-square) |
+| [mongodb-memory-server](https://github.com/typegoose/mongodb-memory-server) | [#1063](https://github.com/typegoose/mongodb-memory-server/pull/1063), [#1064](https://github.com/typegoose/mongodb-memory-server/pull/1064) · dead links and typos, shipped in v12.0.0 | ![merged](https://img.shields.io/badge/merged-4066FF?style=flat-square) |
+| [Amadeus](https://github.com/Code-Amadeus/Amadeus) | [#318](https://github.com/Code-Amadeus/Amadeus/pull/318) · keeps 31 background asyncio tasks from being lost | ![merged](https://img.shields.io/badge/merged-4066FF?style=flat-square) |
+| [npm/cli](https://github.com/npm/cli) | [#10343](https://github.com/npm/cli/pull/10343) · scoped-registry auth for `npm diff` | ![in review](https://img.shields.io/badge/in%20review-3A3F4B?style=flat-square) |
 
 <br>
 
 ### `03` Toolbox
 
-![React](https://img.shields.io/badge/React-1C1C19?style=flat-square&logo=react&logoColor=EDE9E1)
-![TypeScript](https://img.shields.io/badge/TypeScript-1C1C19?style=flat-square&logo=typescript&logoColor=EDE9E1)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-1C1C19?style=flat-square&logo=tailwindcss&logoColor=EDE9E1)
-![Vite](https://img.shields.io/badge/Vite-1C1C19?style=flat-square&logo=vite&logoColor=EDE9E1)
-![three.js](https://img.shields.io/badge/three.js-1C1C19?style=flat-square&logo=threedotjs&logoColor=EDE9E1)
-![Node.js](https://img.shields.io/badge/Node.js-1C1C19?style=flat-square&logo=nodedotjs&logoColor=EDE9E1)
-![Express](https://img.shields.io/badge/Express-1C1C19?style=flat-square&logo=express&logoColor=EDE9E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-1C1C19?style=flat-square&logo=mongodb&logoColor=EDE9E1)
-![GraphQL](https://img.shields.io/badge/GraphQL-1C1C19?style=flat-square&logo=graphql&logoColor=EDE9E1)
-![Java](https://img.shields.io/badge/Java-1C1C19?style=flat-square&logo=openjdk&logoColor=EDE9E1)
-![Python](https://img.shields.io/badge/Python-1C1C19?style=flat-square&logo=python&logoColor=EDE9E1)
-![Vitest](https://img.shields.io/badge/Vitest-1C1C19?style=flat-square&logo=vitest&logoColor=EDE9E1)
-![Playwright](https://img.shields.io/badge/Playwright-1C1C19?style=flat-square&logo=playwright&logoColor=EDE9E1)
-![Vercel](https://img.shields.io/badge/Vercel-1C1C19?style=flat-square&logo=vercel&logoColor=EDE9E1)
-![Render](https://img.shields.io/badge/Render-1C1C19?style=flat-square&logo=render&logoColor=EDE9E1)
+![React](https://img.shields.io/badge/React-1A1D25?style=flat-square&logo=react&logoColor=E9ECF1)
+![TypeScript](https://img.shields.io/badge/TypeScript-1A1D25?style=flat-square&logo=typescript&logoColor=E9ECF1)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-1A1D25?style=flat-square&logo=tailwindcss&logoColor=E9ECF1)
+![Vite](https://img.shields.io/badge/Vite-1A1D25?style=flat-square&logo=vite&logoColor=E9ECF1)
+![three.js](https://img.shields.io/badge/three.js-1A1D25?style=flat-square&logo=threedotjs&logoColor=E9ECF1)
+![Node.js](https://img.shields.io/badge/Node.js-1A1D25?style=flat-square&logo=nodedotjs&logoColor=E9ECF1)
+![Express](https://img.shields.io/badge/Express-1A1D25?style=flat-square&logo=express&logoColor=E9ECF1)
+![MongoDB](https://img.shields.io/badge/MongoDB-1A1D25?style=flat-square&logo=mongodb&logoColor=E9ECF1)
+![GraphQL](https://img.shields.io/badge/GraphQL-1A1D25?style=flat-square&logo=graphql&logoColor=E9ECF1)
+![Java](https://img.shields.io/badge/Java-1A1D25?style=flat-square&logo=openjdk&logoColor=E9ECF1)
+![Python](https://img.shields.io/badge/Python-1A1D25?style=flat-square&logo=python&logoColor=E9ECF1)
+![Vitest](https://img.shields.io/badge/Vitest-1A1D25?style=flat-square&logo=vitest&logoColor=E9ECF1)
+![Playwright](https://img.shields.io/badge/Playwright-1A1D25?style=flat-square&logo=playwright&logoColor=E9ECF1)
+![Vercel](https://img.shields.io/badge/Vercel-1A1D25?style=flat-square&logo=vercel&logoColor=E9ECF1)
+![Render](https://img.shields.io/badge/Render-1A1D25?style=flat-square&logo=render&logoColor=E9ECF1)
 
 <br>
 
