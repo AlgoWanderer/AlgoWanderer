@@ -1,5 +1,5 @@
 <a href="https://algowanderer.me">
-  <img src="./assets/header.svg" width="100%" alt="Arnav M. Full-stack developer in Bengaluru. I build for the web, and learn by shipping.">
+  <img src="./assets/header.svg" width="100%" alt="Arnav M. Full-stack developer in Bengaluru.">
 </a>
 
 <br>
