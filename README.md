@@ -4,7 +4,7 @@
 
 <br>
 
-I'm a third-year Information Science student at **BIT Bangalore**. I build full-stack web products: React and TypeScript up front, Node, Express and MongoDB behind. I care about the details that make software feel solid: fast pages, honest data, and code someone else can pick up.
+I'm a third-year Information Science student at **BIT Bangalore**. I build full-stack web apps, mostly with React and TypeScript on the front end and Node, Express and MongoDB on the back end. Lately I've also been fixing bugs in open-source libraries I use.
 
 **Now:** polishing BIT HUB · DSA in Java · learning Japanese
 
